@@ -1,0 +1,20 @@
+{
+  "name": "doclao-api-v1.1",
+  "version": "1.1.0",
+  "description": "Doclao Backend API v1.1 - WeChat Login, Dynamic Welcome, RAG Query, Data Pipeline",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js",
+    "prod": "NODE_ENV=production node src/app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "sql.js": "^1.9.0",
+    "jsonwebtoken": "^9.0.2",
+    "axios": "^1.6.5",
+    "dotenv": "^16.3.1",
+    "uuid": "^9.0.0"
+  }
+}
